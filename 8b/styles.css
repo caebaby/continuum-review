@@ -1065,3 +1065,9 @@ body[data-trim] .hero-foot { text-transform: none; letter-spacing: .01em; font-s
 /* Trimmed page: quieter hero paragraph so it doesn't compete with the headline (Chris, 11-12) */
 body[data-trim] .hero-aside p { font-size: 15.5px; line-height: 1.55; margin-bottom: 24px; max-width: 26em; }
 @media (max-width: 900px) { body[data-trim] .hero-aside p { font-size: 14.5px; margin-bottom: 20px; } }
+
+/* Dec 2026: Continuum's own logo (live-site PNG, white on transparent) as a mask, so it takes the text colour */
+.wordmark-logo { display: block; }
+.wm-logo { display: block; width: 188px; aspect-ratio: 733 / 138; background: currentColor; -webkit-mask: url(img/cpp-logo.png) left center / contain no-repeat; mask: url(img/cpp-logo.png) left center / contain no-repeat; }
+@media (max-width: 900px) { .wm-logo { width: 160px; } }
+.mark-fill { fill-rule: evenodd; }
